@@ -23,6 +23,7 @@ The robot:
 src/otto_line_follower.py   final competition program
 tools/sensor_test.py        shows what each line sensor sees (eye colours + values)
 tools/calibrate.py          measures white, grey and black and prints thresholds
+docs/Ryhma2_dokumentaatio.docx   team project documentation (in Finnish)
 ```
 
 ## How it works
